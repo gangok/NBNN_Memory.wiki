@@ -4,6 +4,7 @@ NBNN_Memory is an open source code to perform image classification using NBNN cl
 #Requirements
 - opencv 2.4.9
 - vlfeat 0.9.20
+- [Spherical Hashing](http://sglab.kaist.ac.kr/projects/Spherical_Hashing/)(source code included)
 
 #How to run
 for MS VS2010
